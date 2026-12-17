@@ -1,0 +1,46 @@
+# Compiled Object files
+*.o
+*.lo
+*.obj
+
+# Precompiled Headers & Preprocessor outputs
+*.gch
+*.pch
+*.i
+*.ii
+
+# Assembly & LLVM Bitcode outputs
+*.s
+*.bc
+
+# Executables
+*.exe
+*.out
+*.app
+a.out
+myexe
+Myexe
+prog
+
+# Libraries
+*.lib
+*.a
+*.so
+*.dylib
+*.dll
+
+# Debug symbols
+*.dSYM/
+*.pdb
+
+# CMake / Build directories
+build/
+cmake-build-*/
+
+# Editor / IDE / OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
